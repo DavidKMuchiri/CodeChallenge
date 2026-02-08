@@ -1,0 +1,64 @@
+.aboutMissionContainer{
+    display: flex;
+    justify-content: center;
+    border: 2px solid black;
+    padding: 80px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin: 60px;
+    border-radius: 15px 15px 15px 15px;
+}
+
+.aboutMission{
+    text-align: center;
+    padding: 0px 150px;
+    border-right: 2px solid gray;
+    border-left: 2px solid gray;
+    /* border: 2px solid rgb(255, 255, 255); */
+}
+
+.aboutMission h2{
+    color: white;
+    margin: 0;
+}
+.aboutMissionBreak{
+    margin-left: 12%;
+    max-width: 120px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border: 1px solid gray;
+}
+
+.aboutMissionDescription{
+    font-weight: 700;
+    color: gray;
+    margin: 0;
+}
+
+.aboutMissionDescription b{
+    margin-top: 50px;
+}
+
+@media all and (max-width: 990px){
+    .aboutMissionContainer{
+        display: flex;
+        justify-content: center;
+        border: 2px solid black;
+        padding: 40px;
+        background-color: rgba(255, 255, 255, 0.1);
+        margin: 10px;
+        border-radius: 15px 15px 15px 15px;
+    }
+    .aboutMission{
+        text-align: center;
+        padding: 0px 50px;
+        border-right: 2px solid gray;
+        border-left: 2px solid gray;
+        /* border: 2px solid black; */
+    }
+    .aboutMissionBreak{
+        margin-left: 17%;
+    }
+    .aboutMissionContainer{
+        padding: 80px 30px;
+    }
+}

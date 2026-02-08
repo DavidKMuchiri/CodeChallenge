@@ -1,0 +1,11 @@
+.about{
+    background-color: rgba(0, 0, 0, 0.8);
+    /* border: 3px solid red; */
+}
+
+.personTitle, .missionTitle, .wordTitle{
+    text-align: center;
+    font-size: 250%;
+    color: white;
+}
+

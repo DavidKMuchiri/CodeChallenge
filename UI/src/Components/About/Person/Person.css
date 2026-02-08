@@ -1,0 +1,96 @@
+.aboutPerson{
+    /* border: 4px solid rgb(255, 81, 0); */
+    display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+	grid-template-rows: 1fr;
+    padding: 10px 30px;
+    margin: 60px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px 10px 10px 10px;
+}
+
+.aboutPersonImage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    /* border: 2px solid rgb(255, 255, 255); */
+}
+
+.aboutPersonImage img{
+    margin-left: 30%;
+    width: 35%;
+    border-radius: 50%;    
+}
+
+.aboutPersonDetailsCont{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.aboutPersonDetails{
+    /* border: 2px solid white; */
+    margin-right: 30%;
+    width: 45%;
+    padding: 10px 30px 30px 40px;
+    /* border: 2px solid green; */
+    border-radius: 10px 10px 10px 10px;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+.aboutPersonName{
+    color: white;
+}
+
+.aboutPersonDetails p{
+    color: gray;
+}
+
+.aboutPersonLineBreak{
+    max-width: 140px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    border: 1px solid gray;
+}
+
+@media all and (max-width: 990px){
+    .aboutPerson{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 10px 30px;
+        margin: 60px 10px;
+        background-color: rgba(255, 255, 255, 0.1);
+        border-radius: 10px 10px 10px 10px;
+    }
+
+    .aboutPersonImage img{
+        margin: 0;
+        width: 40%;
+        border-radius: 50%;    
+    }
+
+    .aboutPersonDetails{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin: 0;
+        width: 80%;
+        padding: 10px 30px 30px 30px;
+        /* border: 2px solid green; */
+    }
+    .aboutPersonLineBreak{
+        width: 140px;
+        margin-top: 8px;
+        margin-bottom: 20px;
+        border: 1px solid gray;
+    }
+
+    .aboutPersonName{
+        text-align: center;
+    }
+}

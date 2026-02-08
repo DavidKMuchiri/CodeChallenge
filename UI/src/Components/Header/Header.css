@@ -1,0 +1,160 @@
+.header{
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.8);
+    box-sizing: border-box;
+    /* border: 2px solid white; */
+}
+.headerLogo{
+    margin-left: 10px;
+    width: 250px;
+    height: 70px;
+}
+
+.headerLinks{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 23%;
+    /* border: 2px solid white; */
+    max-width: fit-content;
+    padding: 10px;
+    box-sizing: border-box;
+
+}
+.active{
+    border-bottom: 2px solid var(--color-primary);
+}
+.headerLinks p{
+    font-size: 110%;
+    text-decoration: none;
+    padding-bottom: 8px;
+    margin: 20px;
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.headerLinks p:hover{
+    color: var(--color-primary);
+}
+
+.headerIcons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: 25px;
+    /* border: 1px solid rgb(255, 255, 255); */
+    max-width: fit-content;
+}
+.headerIcons p a, .headerIcons .loginlogout{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 5%;
+    border-radius: 18px;
+    color: white;
+    border: 1px solid rgb(255, 255, 255);
+    padding: 5px;
+    cursor: pointer;
+    outline: 0;
+    transition: all 0.2s;
+    /* width: 200px; */
+}
+.headerIcons p a:hover, .headerIcons .loginlogout:hover{
+    /* transform: scale(1.02); */
+    background-color: rgb(187, 0, 25);
+    border: 1px solid rgb(187, 0, 25);
+
+}
+
+.headerIcons p a:active, .headerIcons .loginlogout:active{
+    /* transform: scale(0.98); */
+    border: 1px solid rgb(114, 0, 15);
+    background-color: rgb(114, 0, 15);
+}
+.headerIcons p b{
+    white-space: nowrap;
+    /* margin-right: 10%; */
+    padding-left: 10px;
+}
+.headerIcons p svg{
+    /* border: 2px solid white; */
+    /* width: 10%; */
+    height: 20px;
+}
+
+.navbarIcons{
+    margin-left: auto;
+}
+
+.navbarIcons{
+    cursor: pointer;
+    display: none;
+}
+
+.navbarIcon{
+    color: white;
+    font-size: 200%;
+}
+
+.mobileNav{
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+@media all and (max-width: 990px) {
+    .mobileNav{
+        width: 40%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        top: 94px;
+        position: absolute;
+        padding: 10px 20px;
+        transition: 0.3s ease-in-out;
+        /* background-color: red; */
+        background-color:  rgba(0, 0, 0, 0.9);
+        z-index: 6;
+        /* border: 1px solid rgba(155, 155, 155); */
+    }
+    
+    .navbarIcons{
+        display: block;
+        margin-left: auto;
+    }
+
+    .headerLinks{
+        display: flex;
+        flex-direction: column;
+        margin: 0;
+        padding: 0px;
+    }
+    
+
+    .hideNav{
+        right: -500px
+    }
+
+    .showNav{
+        right: -10px;
+    }
+
+    .headerIcons{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+        margin: 0px 0px 0px 10px;
+        /* border: 1px solid rgb(255, 255, 255); */
+    }
+    .headerIcons p a{
+        margin-right: 0%;
+        border: 1px solid rgba(255, 255, 255, 0);
+    }
+    
+  }

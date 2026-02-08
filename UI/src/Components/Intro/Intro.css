@@ -1,0 +1,5 @@
+.introContainer{
+    background-image: linear-gradient(rgba(0, 0, 0, 0), rgb(0, 0, 0)), url('../../Pictures/coding1.jpg');
+    background-size: cover;
+    /* border: 1px solid red; */
+}

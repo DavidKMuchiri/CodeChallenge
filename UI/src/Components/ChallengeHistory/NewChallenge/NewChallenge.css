@@ -1,0 +1,194 @@
+.newChallengeContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0px;
+    background-color: rgba(0, 0, 0, 0.6);
+    position: absolute;
+    top: 0px;
+    z-index: 4;
+    width: 100%;
+    min-height: 150vh;
+    /* border: 2px solid rgb(255, 0, 0); */
+}
+.newChallenge{
+    background-color: white;
+    padding: 20px 70px 40px 70px;
+    width: 70%;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px var(--color-grey);
+}
+.newChallengeCancel{
+    color: var(--color-red);
+    font-weight: 700;
+    font-size: 130%;
+    cursor: pointer;
+    margin-left: auto;
+}
+.newChallengeIntro{
+    display: flex;
+    align-items: center; 
+    /* border: 2px solid rgb(255, 0, 0); */
+
+}
+.newChallengeIntro h2{
+    text-align: center;
+    /* border: 2px solid rgb(255, 0, 0); */
+    width: 58%;
+    color: var(--color-grey);
+    margin: 0;
+
+
+}
+.newChallengeIntro .newChallengeIntroPerson{
+    display: flex;
+    align-items: center;    
+}
+.newChallengeIntro div div{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    color: var(--color-grey);
+}
+.newChallengeIntro div div h3{
+    margin: 0px 0px 0px 0px;
+}
+.newChallengeIntro div div p{
+    margin: 0;
+}
+.newChallengeIntro div img{
+    margin: 0px 0px 0px 40px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.newChallengeDetails{
+    display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+	grid-template-rows: 1fr;
+	gap: 30px;
+    margin: 30px 0px;
+}
+/* .newChallengeLanguages{
+    border: 2px solid red;
+} */
+.newChallengeLanguages h3{
+    color: var(--color-grey);
+}
+.newChallengeLanguages p{
+    display: inline-block;
+    max-width: max-content;
+    margin: 0;
+    border: 1px solid var(--color-grey);
+    margin: 0px 10px 10px 0px;
+    padding: 3px 5px;
+    font-size: 90%;
+    box-shadow: 0px 0px 2px var(--color-grey);
+    border-radius: 3px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+.newChallengeLanguages p:hover{
+    color: black;
+}
+.newChallengeLanguagesChosen{
+    color: rgb(255, 255, 255);
+    background-color: rgb(237, 0, 0);
+}
+.newChallengeLanguagesNormal{
+    color: var(--color-grey);
+}
+.newChallengeDate{
+    /* width: 50%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* border: 2px solid red; */
+}
+.newChallengeDate input{
+    padding: 3px 10px;
+    color: var(--color-grey);
+}
+.newChallengeDescription{
+    margin-bottom: 30px;
+}
+.newChallengeDescription h3{
+    color: var(--color-grey);
+}
+.newChallengeDescription textarea{
+    padding: 5px;
+    width: 100%;
+}
+.newChallengeQuestion h3{
+    color: var(--color-grey);
+}
+.newChallengeQuestion input{
+    padding: 5px;
+    width: 60%;
+}
+.newChallengeButton{
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: center;
+    padding: 10px 0px;
+}
+.newChallengeButton button{
+    color: white;
+    outline: 0;
+    padding: 10px 10px;
+    font-size: 105%;
+    border: 1px solid var(--color-grey);
+    background-color: var(--color-red);
+    border-radius: 3px;
+    transition: 0.2s ease-in-out;
+    cursor: pointer;
+}
+.newChallengeButton button:hover{
+    transform: scale(1.04);
+}
+.newChallengeButton button:active{
+    transform: scale(0.9);
+}
+@media all and (max-width: 990px){
+    .newChallengeContainer{
+        top: -150px;
+    }
+    .newChallenge{
+        padding: 20px 20px 40px 20px;
+        width: 90%;
+    }
+
+    .newChallengeIntro h2{
+        text-align: center;
+        /* border: 2px solid rgb(255, 0, 0); */
+        width: 40%;
+    
+    }
+    .newChallengeIntro div div h3{
+        margin: 0px 0px 0px 0px;
+    }
+
+    .newChallengeIntro div img{
+        margin: 0px 0px 0px 0px;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+    }
+    .newChallengeIntro .newChallengeIntroPerson{
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: flex-start;
+        width: 28%;  
+        /* border: 1px solid red; */
+    }
+    .newChallengeQuestion input{
+        width: 97%;
+    }
+    .newChallengeDescription textarea{
+        padding: 5px;
+        width: 97%;
+    }
+
+}

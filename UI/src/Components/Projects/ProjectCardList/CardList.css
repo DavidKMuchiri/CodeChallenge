@@ -1,0 +1,16 @@
+.cardListContainer{
+    display: flex;
+    justify-content: center;
+}
+
+.cardsContainer{
+    display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+	grid-template-rows: 1fr;
+	gap: 30px;
+}
+@media all and (max-width: 990px){
+    .cardsContainer{
+        gap: 20px;
+    }
+}

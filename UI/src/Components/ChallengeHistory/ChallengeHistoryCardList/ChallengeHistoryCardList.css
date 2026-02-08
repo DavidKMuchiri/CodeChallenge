@@ -1,0 +1,32 @@
+.C_H_cardListContainer{
+    display: flex;
+    justify-content: center;
+}
+
+.C_H_cardsContainer{
+    display: flex;
+    overflow-x: scroll;
+    padding: 8px 0px 0px 8px;
+    /* border: 1px solid red; */
+    width: 100%;
+    /* animation: scroll 2s 2s 2 linear; */
+}
+
+.C_H_cardsContainer::-webkit-scrollbar{
+    height: 8px;
+    opacity: 0.5;
+}
+.C_H_cardsContainer::-webkit-scrollbar-track{
+    background-color: rgb(187, 0, 25);
+    border-radius: 20px 20px 20px 20px;
+}
+
+.C_H_cardsContainer::-webkit-scrollbar-thumb{
+    border: 1px solid rgb(187, 0, 25);
+    border-radius: 20px 20px 20px 20px;
+    background-color: rgb(255, 255, 255);
+}
+
+.C_H_cardsContainer::-webkit-scrollbar-thumb:hover{
+    background-color: rgb(216, 216, 216);
+}

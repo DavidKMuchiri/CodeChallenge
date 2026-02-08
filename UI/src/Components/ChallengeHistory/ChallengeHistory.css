@@ -1,0 +1,105 @@
+.C_H_Parent{
+    /* border: 1px solid green; */
+    /* overflow-y: scroll;
+    height: 100vh; */
+    padding: 0px 3px;
+}
+.C_H_Search{
+    margin: 10px 0px;
+    height: 40px;
+    /* height: fit-content; */
+    /* border: 1px solid white; */
+}
+.C_H_Parent .C_H_Button{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0px 20px 0px 0px;
+    
+}
+.C_H_Parent .C_H_Button button{
+    color: white;
+    outline: 0;
+    padding: 10px 30px;
+    font-size: 120%;
+    border: 1px solid black;
+    background-color: var(--color-red);
+    border-radius: 3px;
+    transition: 0.2s ease-in-out;
+    cursor: pointer;
+}
+.C_H_Parent .C_H_Button button:hover{
+    transform: scale(1.04);
+}
+.C_H_Parent .C_H_Button button:active{
+    transform: scale(0.95);
+}
+.C_H_container{
+    /* margin: 2%; */
+    /* background-color: rgb(0, 0, 0, 0.5); */
+    /* border: 1px solid white; */
+    background-color: rgba(0, 0, 0, 0.8);
+    position: relative;
+    /* overflow-y: hidden; */
+}
+
+.C_H_container h4{
+    display: flex;
+    align-items: center;
+    color: white;
+}
+.C_H_containerAdd{
+    color: var(--color-primary);
+    background-color: white;
+    padding: 1px 18px;
+    font-size: 80%;
+    border-radius: 13px;
+    margin-left: 10px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+.C_H_containerAdd:hover{
+    background-color: rgb(202, 202, 202);
+}
+.C_H_title{
+    font-size: 250%;
+    color: white;
+    cursor: pointer;
+    /* border: 1px solid white; */
+    max-width: fit-content;
+}
+
+.C_H_contributers img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 2%;
+}
+.endMessage{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--color-red);
+    font-size: 200%;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 2px;
+}
+.endMessageEmoji{
+    padding-left: 10px;
+    /* border: 1px solid blue; */
+}
+.backToTop{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    color: white;
+    cursor: pointer;
+    margin-right: 20px;
+    font-size: 200%;
+    font-weight: 700;
+    transition: 0.2s ease-in-out;
+}
+.backToTop:hover{
+    color: var(--color-red);
+}

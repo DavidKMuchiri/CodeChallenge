@@ -1,0 +1,104 @@
+.footerContainer{
+    padding: 60px 135px;
+    background-color: rgb(236, 29, 64);
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 10px 0px 0px 0px;
+}
+
+.footerHeading{
+    margin: 0;
+    font-size: 300%;
+}
+.footerLineBreak{
+    margin-left: 1%;
+    margin-top: 4%;
+    margin-bottom: 5%;
+    max-width: 95%;
+    border: 1px solid white;
+}
+
+.footerContent{
+    display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+	grid-template-rows: 1fr;
+	gap: 10px;
+}
+.footerContentHeading{
+    margin-top: 0;
+    font-size: 180%;
+}
+
+/* .footerPastChallenges, .footerAboutUsContainer, .footerContactsContainer{
+    width: 33%;
+    border: 2px solid tomato;
+} */
+.footerPastChallenges a{
+    display: block;
+    text-decoration: none;
+    margin-bottom: 4%;
+    color: white;
+}
+.footerAboutUs p{
+    display: block;
+    text-decoration: none;
+    margin-bottom: 13%;
+    margin-left: 3px;
+    color: white;
+    cursor: pointer;
+}
+
+.footerAboutUs{
+    padding-right: 35%;
+    padding-bottom: 15%;
+    border-right: 2px solid white;
+    max-width: fit-content;
+}
+
+.footerWhatsappNumbers, .footerEmail{
+    display: flex;
+    align-items: center;
+}
+.footerEmail a{
+    color: white;
+    cursor: pointer;
+}
+
+.footerWhatsappNumbers ul, .footerEmail ul{
+    list-style: none;
+}
+.footerIcon{
+    width: 13%;
+}
+.footerCopyright{
+    display: flex;
+    align-items: center;
+    margin-top: 4%;
+    font-size: 70%;
+    font-weight: 700;
+}
+.footerCopyright b:nth-child(1){
+    margin-top: 4px;
+}
+.footerCopyright p{
+    font-size: 95%;
+}
+@media screen and (max-width: 1353px) {
+    .footerAboutUs{
+        border: 0;
+    }
+}
+@media all and (max-width: 990px){
+    .footerContainer{
+        padding: 60px 20px;
+        background-color: rgb(236, 29, 64);
+        color: white;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+    
+    .footerAboutUs{
+        padding: 0px 0px;
+        max-width: fit-content;
+        /* border: 1px solid green; */
+    }
+}
