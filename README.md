@@ -55,7 +55,7 @@ cd code-challenge-app
 ```bash
 cd API
 npm install
-# Create a .env file and add your MONGODB_URI
+#Modify the .env file
 npm run start:dev
 
 ```
@@ -63,7 +63,7 @@ npm run start:dev
 3. **Setup Frontend (UI)**:
 
 ```bash
-cd ../UI
+cd UI
 npm install
 npm start
 
